@@ -5,6 +5,12 @@
 It is enabled with the `--no-placeholders` argument. It expects a list of
 regular expression patterns to check against the assets name and path.
 
+Especially useful for finding raw files (e.g `.pds`, `.blend`, `.godot`, `.java`, etc.).
+Those are meant to be compiled or baked before reaching the player.
+
+With proper file naming, it can even find assets that should not be leaked.
+As an example see the [Step by step use case](#step-by-step-use-case) below.
+
 Cheat sheet for commonly used patters:
 | File to catch | Pattern|
 |---|---|
@@ -30,10 +36,28 @@ or replace with finished artwork (in case of placeholder).
 Renaming the asset also resolves the finding.
 
 ## Step by step use case
+Imagine working on Half-Life 3 in the Source engine. Every asset related
+to that project has somewhere a `hl3` in the asset name.
+Then a small bug was fixed in the engine, and needs urgent deployment.
+
+Let's use `asset-lint` to prevent leaking HL3 assets:
+```
+asset-linter --assets-root ./assets/ --no-placeholders .*hl3.*
+```
+It will generate the following finding (just as an example):
+> Found placeholder asset: "./hl3.exe"
+
+1. Find all places of `hl3.exe` in your project, and (temporary) disable to export or pack it.
+2. After baking the project again, validate that the command above doesn't
+list any more `hl3` assets.
 
 ## Rationale
 Relying on strict file naming, this rule can prevent unwanted files to reach the end user.
 
 ## Edge cases
+Symlinks are not followed, and relative paths are not resolved.
 
 ## Technical details
+The tool iterates over the file paths as strings, and compares to each
+pattern. At the first pattern match, it will generate a warning for
+that asset.

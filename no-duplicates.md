@@ -17,10 +17,10 @@ asset-linter --assets-root ./assets/ --no-duplicates
 It will generate the following finding:
 > Duplicated assets: "assets/icon.png" and "assets/logo.png"
 
-- Decide to use `assets/logo.png` instead of `assets/icon.png`
-- Find and replace all usage of `assets/icon.png` in your project, and replace it with `assets/logo.png`
-- _Sanity check: after the replace, there are no usage of `assets/icon.png`_
-- Remove `assets/icon.png` from the project, or delete it from disk
+1. Decide to use `assets/logo.png` instead of `assets/icon.png`
+2. Find and replace all usage of `assets/icon.png` in your project, and replace it with `assets/logo.png`
+3. _Sanity check_ (optional): after the replace, there are no usage of `assets/icon.png`
+4. Remove `assets/icon.png` from the project, or delete it from disk
 
 ## Rationale
 Both of the assets have the exact same binary content. Every place where `<asset_one>` is used, could be replaced with `<asset_two>` or vice versa.
