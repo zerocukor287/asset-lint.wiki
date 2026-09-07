@@ -42,7 +42,7 @@ Then a small bug was fixed in the engine, and needs urgent deployment.
 
 Let's use `asset-lint` to prevent leaking HL3 assets:
 ```
-asset-linter --assets-root ./assets/ --no-placeholders .*hl3.*
+asset-lint --assets-path ./assets/ --no-placeholders .*hl3.*
 ```
 It will generate the following finding (just as an example):
 > Found placeholder asset: "./hl3.exe"

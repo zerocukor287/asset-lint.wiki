@@ -12,7 +12,7 @@ Replace all usages of one of the duplicates and then remove it from the project.
 Imagine that `assets/icon.png` and `assets/logo.png` is the same.  
 Call asset linter with the following parameters to reveal the duplicates:
 ```
-asset-linter --assets-root ./assets/ --no-duplicates
+asset-lint --assets-path ./assets/ --no-duplicates
 ```
 It will generate the following finding:
 > Duplicated assets: "assets/icon.png" and "assets/logo.png"

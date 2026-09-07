@@ -1,4 +1,4 @@
-![asset-linter logo](https://github.com/zerocukor287/asset-lint/blob/main/assets/asset-lint.png)
+![asset-lint logo](https://github.com/zerocukor287/asset-lint/blob/main/assets/asset-lint.png)
 
 ## Welcome to the `asset-lint` wiki!
 
