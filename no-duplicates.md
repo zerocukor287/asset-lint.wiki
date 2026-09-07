@@ -38,3 +38,7 @@ The better question: why are there empty files?
 This rule works based on the hash generated from the file content (using the [blake3](https://crates.io/crates/blake3) algorithm).
 It compares those hashes against each other.
 It lists each duplicate pair once.
+
+This rule considered when calculating the total reclaimable space.
+
+Since `asset-lint` `v0.1.0`.

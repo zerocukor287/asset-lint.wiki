@@ -61,3 +61,5 @@ Symlinks are not followed, and relative paths are not resolved.
 The tool iterates over the file paths as strings, and compares to each
 pattern. At the first pattern match, it will generate a warning for
 that asset.
+
+Since `asset-lint` `v0.1.0`.

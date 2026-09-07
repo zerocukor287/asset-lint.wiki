@@ -22,8 +22,25 @@ Cheat sheet for sizes:
 | 2 Gb | 2 147 483 648 |
 | 4 Gb | 4 294 967 296 |
 
+## Possible solution
+Reduce the file size to fit the required margin.  
+For images, a higher compression level, a different file format,
+or reduced resolution could help reaching the target.  
+For audio files, higher compression level, a different format,
+or reduced length could help reaching the target.  
+For models, reducing the vertex/polygon count, merging vertices,
+simplifying animation, or splitting into separate files could help reaching the target.
+
 ## Rationale
 Some platforms introduce hard limits for file sizes.
 
 > [!WARNING]
 Some file systems (e.g. FAT32) only supports files up to 4 GB
+
+## Technical details
+This rule checks the size of each asset, and generates a warning
+if the size is bigger than the margin.
+
+This rule considered when calculating the total reclaimable space.
+
+Since `asset-lint` `v0.1.0`.
