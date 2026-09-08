@@ -39,7 +39,7 @@ As of writing:
 > 4. The size any single extracted file should not be greater than 200MB.
 > 5. The filenames are case sensitive and should be encoded as UTF-8.
 
-The following parameters will list any assets that breaks rule 3:
+The following parameters will list any assets that breaks rule 4:
 ```bash
 asset-lint --assets-path . --max-size 209715200
 ```
