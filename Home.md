@@ -38,10 +38,12 @@ To extract the packed assets, the following steps use [Godot RE Tools](https://g
 3. Use `asset-lint` within the previously created folder to find duplicates, debug binaries, or placeholder assets you didn't mean to publish yet.
 
 ## Arguments
-The supported calling arguments listed here by alphabetical order:
+Use `asset-lint --help` to get the list of calling arguments.
+For reference, the supported calling arguments listed here:
 - `--assets-path <ASSETS_PATH>` Path of the root of the asset folder.
 - `--export-asset-list <PATH>` Exports the asset lists, so future runs are faster. Helpful when refining the checks while having managing many big assets. The file should be re-exported if assets are changed.
 - `--max-file-count <FILE_COUNT>` Creates a single warning if the number of files exceeds `<FILE_COUNT>`. More info at [max-file-count](./max-file-count.md)
+- `--max-filename-length <MAX_FILENAME_LENGTH>` Creates a warning for each file whose path is too long. More info at []()
 - `--max-size <MAX_SIZE>` Creates a warning for every asset that is bigger than the `<MAX_SIZE>`. More information at [max-size](./max-size.md).
 - `--no-duplicates` Creates a warning for every duplicated file pair. More info at [no-duplicates](./no-duplicates.md)
 - `--no-placeholders <PATTERN_1> <PATTERN_N>` Creates a warning if an asset path + file name matches at least one of the patterns. It takes variable number of patters. More information at [no-placeholders](./no-placeholders.md)
