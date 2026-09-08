@@ -66,19 +66,19 @@ debug binaries, or placeholder assets you didn't mean to publish yet.
 Use `asset-lint --help` to get the list of calling arguments.
 For reference, the supported calling arguments listed below.  
 **Checks**:
-- [`--list-biggest-files <LIST_BIGGEST_FILES>`](./list-biggest-files.md)
+- [`--list-biggest-files <LIST_BIGGEST_FILES>`](./list-biggest-files)
 Creates info messages mentioning the biggest files along their sizes.
-- [`--max-file-count <FILE_COUNT>`](./max-file-count.md)
+- [`--max-file-count <FILE_COUNT>`](./max-file-count)
 Creates a single warning if the number of files exceeds `<FILE_COUNT>`.
-- [`--max-filename-length <MAX_FILENAME_LENGTH>`](./max-filename-length.md)
+- [`--max-filename-length <MAX_FILENAME_LENGTH>`](./max-filename-length)
 Creates a warning for each file whose path is too long.
-- [`--max-size <MAX_SIZE>`](./max-size.md)
+- [`--max-size <MAX_SIZE>`](./max-size)
 Creates a warning for every asset that is bigger than the `<MAX_SIZE>`.
-- [`--max-total-size <MAX_SIZE>`](./max-total-size.md)
+- [`--max-total-size <MAX_SIZE>`](./max-total-size)
 Creates a single warning if the total size of the assets exceeds `<MAX_SIZE>`
-- [`--no-duplicates`](./no-duplicates.md)
+- [`--no-duplicates`](./no-duplicates)
 Creates a warning for every duplicated file pair.
-- [`--no-placeholders <PATTERN_1> <PATTERN_N>`](./no-placeholders.md)
+- [`--no-placeholders <PATTERN_1> <PATTERN_N>`](./no-placeholders)
 Creates a warning if an asset path + file name matches at least one of the patterns. It takes variable number of patters.
 
 **Input/output**:
