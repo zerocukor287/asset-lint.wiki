@@ -35,9 +35,6 @@ simplifying animation could help reaching the target.
 Some platforms introduce hard limits for file sizes.
 
 ## Technical details
-This rule checks the size of each asset, and generates a warning
-if the size is bigger than the margin.
-
-This rule considered when calculating the total reclaimable space.
+This rule checks the size of each asset, summarize them, and generates a warning if the total size is bigger than the margin.
 
 Since `asset-lint` `v0.1.1`.
