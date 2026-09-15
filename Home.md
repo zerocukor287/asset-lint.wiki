@@ -5,7 +5,7 @@
 This is the detailed documentation that can be used as a reference.
 
 This documentation is compatible with  
-`asset-lint` version **0.1.1**
+`asset-lint` version **0.1.2**
 
 # Installation
 Head to the
